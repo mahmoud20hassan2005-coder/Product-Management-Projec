@@ -209,7 +209,7 @@ if(datapro[i].title.includes(value.toLowerCase())){
 }else{
 
 {
-if(datapro[i].category.includes(value.tolowerCase())){
+if(datapro[i].category.includes(value.toLowerCase())){
   table += `
     <tr>
       <td>${i}</td>
@@ -230,4 +230,3 @@ if(datapro[i].category.includes(value.tolowerCase())){
 }
 document.getElementById('tbody').innerHTML = table ;  
 }
-
