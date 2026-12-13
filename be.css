@@ -83,3 +83,13 @@ text-transform:uppercase;
 th,td{padding:5px;}
 
  
+
+/* responsive */
+@media (max-width: 768px){
+  .crud{ width: 94%; }
+  .price{ display: flex; flex-wrap: wrap; gap: 4px; }
+  .price input{ width: 48%; }
+  #btnsearch{ gap: 8px; }
+  table{ display: block; overflow-x: auto; white-space: nowrap; font-size: 13px; }
+  th, td{ padding: 4px 6px; }
+}
